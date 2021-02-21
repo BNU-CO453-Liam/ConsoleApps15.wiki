@@ -35,9 +35,8 @@ The Application should:
 ## Testing: Screen Shots (16 Marks)
 ![Screen Shot](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01-Test.jpg)
 ## Unit Testing (24 Marks)
-![Unit Testing](https://github.com/BNU-CO453-Liam/ConsoleApps15/Images/UnitTests-App01.jpg)
+![Unit Testing](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/app01-unit-test.jpg)
 
-*This screen shot needs replacing by the students own unit testing*
 ## Testing: Black Box (30 Marks)
 ## Valid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
