@@ -63,8 +63,8 @@ The Application should:
 | 03 | Invalid number | choice = "miles" | Error Message |  | |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Limitation - Could reduce decimal places of results
+2. Improvement - Could add extra units to convert such as kilometres, yards, centimeters etc
+3. Extension - Could add a method that asks the user if they want to convert a different pair of units after
+4. Improvement - Could clear portions of the console after selections to improve the presentation
+5. Limitation - Could add error handling for invalid selections e.g regex
