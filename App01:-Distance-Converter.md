@@ -44,16 +44,16 @@ The Application should:
 |:---:|-----|------|------|------|------|
 | 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
 | 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 | ok |
-| 03 | Feet to Miles | feet = 5280 | 1.0 | 1 | - |
-| 04 | Feet to Miles | feet = 10560 | 2.0 | 2 | - |
+| 03 | Feet to Miles | feet = 5280 | 1.0 | 1 | could display float |
+| 04 | Feet to Miles | feet = 10560 | 2.0 | 2 | could display float |
 | 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 |ok |
 | 06 | Miles to Metres | miles = 2.0 | 3218.69 | 3218.68 | ok |
-| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1 | - |
-| 08 | Meters to Miles | metres = 3218.69 | 2.0 | 2 | - |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28039895013123 | - |
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.561679790026246 | - |
-| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1.000000032 | reduce decimal places |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2.000000064 | reduce decimal places |
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1 | could display float |
+| 08 | Meters to Miles | metres = 3218.69 | 2.0 | 2 | could display float |
+| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28039895013123 | could reduce decimal places |
+| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.561679790026246 | could reduce decimal places |
+| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1.000000032 | could reduce decimal places |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2.000000064 | could reduce decimal places |
 
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
