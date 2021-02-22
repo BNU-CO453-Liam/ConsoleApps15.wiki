@@ -49,10 +49,10 @@ The Application should:
 | 06 | Miles to Metres | miles = 2.0 | 3218.69 | 3218.68 | ok |
 | 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1 | could display float |
 | 08 | Meters to Miles | metres = 3218.69 | 2.0 | 2 | could display float |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28039895013123 | could reduce decimal places |
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.561679790026246 | could reduce decimal places |
-| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1.000000032 | could reduce decimal places |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2.000000064 | could reduce decimal places |
+| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 | ok |
+| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | ok |
+| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1 | could display as float |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2 | could display as float |
 
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
@@ -62,8 +62,8 @@ The Application should:
 | 03 | Invalid number | choice = "miles" | Error Message |  | |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Limitation - Could reduce decimal places of results
+1. Improvement - 
 2. Improvement - Could add extra units to convert such as kilometres, yards, centimeters etc
 3. Extension - Could add a method that asks the user if they want to convert a different pair of units after
 4. Improvement - Could clear portions of the console after selections to improve the presentation
-5. Limitation - Could add error handling for invalid selections e.g regex
+5. Limitation - 
