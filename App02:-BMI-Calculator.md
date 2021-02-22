@@ -55,8 +55,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Extension - A different option for ages 20 or under could be added to display their BMI and percentile group.
+2. Extension - The program could keep track of the users BMI over time.
+3. Limitation - Depending on the users regional location, only imperial or metric options are shown.
+4. Improvement - The user could be asked if they want to calculate another BMI after.
+5. Improvement - Further developments could allow a users results to be shared on their selected social media platform.
