@@ -59,11 +59,11 @@ The Application should:
 |:---:|-----|------|------|------|------|
 | 01 | Invalid distance | miles = 1.0m | Error Message | ok | ok |
 | 02 | Invalid unit | choice = 55 | Error Message | ok | ok |
-| 03 | Invalid number | choice = "miles" | Error Message |  | |
+| 03 | Invalid number | choice = "miles" | Error Message | "Invalid distance" | existing error handling seems to solve the issue anyway |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Limitation - If a user has selected a unit to convert from, then that unit could be made unavailable to select for a unit to convert to.
-2. Improvement - Extra units could be added to convert such as kilometres, yards, centimeters etc.
+2. Improvement - Extra units could be added to convert such as kilometres, yards, centimetres etc.
 3. Extension - A method could be added that asks the user if they want to convert a different pair of units after.
 4. Improvement - Portions of the console could be cleared after unit selections to improve the presentation and readability.
 5. Extension - A method could be created to log conversion history to a file.
