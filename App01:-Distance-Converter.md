@@ -57,8 +57,8 @@ The Application should:
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message | ok | was difficult to separate the input validation method without breaking functionality |
-| 02 | Invalid unit | choice = 55 | Error Message |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message | ok | ok |
+| 02 | Invalid unit | choice = 55 | Error Message | ok | ok |
 | 03 | Invalid number | choice = "miles" | Error Message |  | |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
