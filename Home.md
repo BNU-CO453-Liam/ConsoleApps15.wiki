@@ -7,7 +7,7 @@ I am interested in software development and enrolled on the Cyber Security cours
 ## CO453 Lesson : Tue 10:30 Nick
 ## Course Work Assessment Part A
 1. [App01: Distance Converter](https://github.com/BNU-CO453-Liam/ConsoleApps15/wiki/App01:-Distance-Converter)
-2. [App02: BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/wiki/Example-Home-Page)
+2. [App02: BMI Calculator](https://github.com/BNU-CO453-Liam/ConsoleApps15/wiki/App02:-BMI-Calculator)
 3. [App03: Student Marks](https://github.com/BNU-CO453/ConsoleApps15/wiki/Example-Home-Page)
 4. [App04: Social Network](https://github.com/BNU-CO453/ConsoleApps15/wiki/Example-Home-Page)
 5. [App05: RPS Game](https://github.com/BNU-CO453/ConsoleApps15/wiki/Example-Home-Page)
