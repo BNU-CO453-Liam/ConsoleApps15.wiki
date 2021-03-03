@@ -33,16 +33,16 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ![App02 Class Diagram](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02-UML.jpg)
 ## Testing
 ### Console Screen Shots (12 Marks)
-*The student should add one or more example screen shot(s) here which shows the application from start to finish*
+
 1. Starting the Application
 2. Inputting values
 3. Outputting results
 4. Displaying a message to BAME groups    
 
-*Please replace these examples*    
-![BMI Calculator](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02-console1.4.jpg)    
+  
+![Console Screen Shots](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02-console1.4.jpg)    
 ### Web Screen Shots (12 Marks)
-*Please replace these examples*    
+   
 
 ![Web Screen Shots](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02-Web1.jpg)
 ![Web Front End](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02-Web2.jpg)
