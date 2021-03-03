@@ -56,7 +56,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ![Web Front End](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App02-unit-tests.jpg)
 
 ## Evaluation (20 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
+
 1. Extension **added** - An option for toddlers (age 2-4) could be added to display their BMI and percentile group.
 2. Extension - The program could keep track of the users BMI over time.
 3. Limitation - Depending on the users regional location, only imperial or metric options are shown.
