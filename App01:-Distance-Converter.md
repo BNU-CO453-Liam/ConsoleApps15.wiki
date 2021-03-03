@@ -31,9 +31,18 @@ The Application should:
 
 ![App01 Class Diagram](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01-UML-Diagram.jpg)
 
-*This was completed in Visual Studio which cannot display the relationships and therefore gets less marks (2) than the same diagram completed in Visual Paradigm.*
 ## Testing: Screen Shots (16 Marks)
 ![Screen Shot](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01-Test.jpg)
+![Screen Shot](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01-console2.jpg)
+![Screen Shot](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01-console3.jpg)
+![Screen Shot](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01-console4.jpg)
+![Screen Shot](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01-console5.jpg)
+![Screen Shot](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01-console6.jpg)
+
+
+
+
+
 ## Unit Testing (24 Marks)
 ![Unit Testing](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/app01-unit-test.jpg)
 
