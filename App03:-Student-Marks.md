@@ -30,8 +30,8 @@ The first version of this application will allow a tutor to enter a single mark 
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Extension - Could add the name of each student that achieved a particular grade to the grade profile.
+2. Extension - An option could be added to select what piece of work or subject a mark is for.
+3. Extension - An option could be added to select what class of students the marks are for.
+4. Limitation - The output could be limited to only display the marks of a selected student.
+5. Improvement - The data could be saved and output statistics compared with the classes of previous years.
