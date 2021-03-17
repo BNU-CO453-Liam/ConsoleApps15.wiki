@@ -29,7 +29,7 @@ The first version of this application will allow a tutor to enter a single mark 
 ![Console Screen Shots](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03-screenshot-input-marks&output-stats.jpg)
 ![Console Screen Shots](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03-screenshot-input-marks&output-grade-profile.jpg)
 ![Console Screen Shots](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03-screenshot-invalid-input&output-marks.jpg)
-![Web Screen Shots](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03-Screenshot-WebApps-Home.jpg)
+![Web Screen Shots](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03-Screenshot-WebApps-home.jpg)
 ![Web Screen Shots](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03-Screenshot-WebApps-List-marks.jpg)
 ![Web Screen Shots](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03-Screenshot-WebApps-AnalyseGrades.jpg)
 ### Results of Unit Testing (44 Marks)
