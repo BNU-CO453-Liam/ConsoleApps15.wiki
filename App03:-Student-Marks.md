@@ -25,7 +25,10 @@ The first version of this application will allow a tutor to enter a single mark 
 ![App03 Class Diagram](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03-UML-ClassDiagram.jpg)
 ## Testing
 ### Example Screen Shots (36 Marks)
-*Screen shots to be inserted by the student, should include examples of each of the features and the student's name*
+![Console Screen Shots](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03-screenshot-input-marks&output-marks.jpg)
+![Console Screen Shots](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03-screenshot-input-marks&output-stats.jpg)
+![Console Screen Shots](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03-screenshot-input-marks&output-grade-profile.jpg)
+![Console Screen Shots](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03-screenshot-invalid-input&output-marks.jpg)
 ### Results of Unit Testing (44 Marks)
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation (20 Marks)
