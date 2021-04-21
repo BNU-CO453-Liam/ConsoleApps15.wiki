@@ -34,8 +34,8 @@ The user can:-
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement - A message is displayed to show what post you are viewing. (Eg. 1/5 posts) **Added**
-2. Limitation - A message post is limited to 150 characters. **Not Added**
-3. Limitation - Comments are limited to 100 characters. **Not Added**
-4. Limitation - Only the author of a post can remove the post. **Not Added**
-5. Improvement, Extension or limitation
+2. Limitation - Message posts and comments have a limited character input. **Added**
+3. Improvement - The user can view the remaining characters available for a message post in real time. **Added**
+4. Limitation - Only the author of a post can remove the post. **Added**
+5. Extension - Could add the function to dislike posts.
 
