@@ -13,14 +13,14 @@ You can if you wish create a web only version (NO CONSOLE APP) which would also 
 You must add any images to an **images** folder (the hmtl naming convention folder names start with lower case letters) inside of the wwwroot folder.  There is no need to add code for users to upload image files.  Although that is an extension that would be needed for a full featured application.
 ## Features
 The user can:-
-1. Add a message Post to the list of posts. **Function works**
-2. Add a photo or image Post to the list of posts. **Function works**
-3. Display all the posts with their comments and likes. **Function works**
-4. Display all the posts for a date/time period. **Function works**
-5. Display all the posts of a particular author. **Function works**
-6. Remove a particular post. **Function works**
-7. Add comments to a particular post. **Function works**
-8. Like and unlike a particular post. **Function works**
+1. Add a message Post to the list of posts.
+2. Add a photo or image Post to the list of posts.
+3. Display all the posts with their comments and likes.
+4. Display all the posts for a date/time period.
+5. Display all the posts of a particular author.
+6. Remove a particular post.
+7. Add comments to a particular post.
+8. Like and unlike a particular post.
 ## Design
 ### UML: Use Case Diagram (16 marks)
 ![Use Case Diagram](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04-UML-UseCaseDiagram.jpg)
