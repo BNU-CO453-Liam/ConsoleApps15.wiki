@@ -28,9 +28,19 @@ The user can:-
 *to be replaced by the student*
 ![Class Diagram](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04-ClassDiagram.jpg)
 ## Testing (18 marks)
-*Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
-### Black Box Testing
-*NONE*
+![unit tests]
+Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04-UnitTests.jpg)
+### Example Screen Shots (36 Marks)
+![Console Screen Shots](https://github.com/BNU-CO453-Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04-console1.jpg)
+Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04-console2.jpg)
+Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04-console3.jpg)
+Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04-console4.jpg)
+Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04-console5.jpg)
+Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04-console6.jpg)
+Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04-console7.jpg)
+Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04-console8.jpg)
+Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04-console9.jpg)
+Liam/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04-console10.jpg)
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement - A message is displayed to show what post you are viewing. (Eg. 1/5 posts) **Added**
